@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T11:13:20.154Z",
+  "updated_at": "2026-11-28T19:25:02.824Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -195,18 +195,6 @@
       "fuel": "GASOLINE"
     },
     {
-      "vin": "5TEUU42N77Z462104",
-      "stock": "462104",
-      "title": "2007 TOYOTA TACOMA ACCESS CAB",
-      "url": "https://www.ameriautogroup.com/inventory/toyota/tacoma-access-cab/462104/",
-      "image": "https://imagescf.dealercenter.net/1280/960/202609-d1c21e4c7f4e4dadb3bd4628836a9ee1.jpg",
-      "price": 13995,
-      "mileage": 135056,
-      "drivetrain": "4WD",
-      "transmission": "AUTOMATIC",
-      "fuel": "GASOLINE"
-    },
-    {
       "vin": "5TDDK3DC6FS105603",
       "stock": "105603",
       "title": "2015 TOYOTA SIENNA",
@@ -255,18 +243,6 @@
       "fuel": "GASOLINE"
     },
     {
-      "vin": "5TFSZ5AN5HX050370",
-      "stock": "050370",
-      "title": "2017 TOYOTA TACOMA ACCESS CAB",
-      "url": "https://www.ameriautogroup.com/inventory/toyota/tacoma-access-cab/050370/",
-      "image": "https://imagescf.dealercenter.net/1280/960/202610-5f98d5f47c40472f87262244e629d8df.jpg",
-      "price": 20495,
-      "mileage": 120502,
-      "drivetrain": "4WD",
-      "transmission": "AUTOMATIC",
-      "fuel": "GASOLINE"
-    },
-    {
       "vin": "1FTFW1E40KFC94901",
       "stock": "C94901",
       "title": "2019 FORD F150 SUPERCREW CAB",
@@ -289,6 +265,18 @@
       "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
+    },
+    {
+      "vin": "JN8AS5MV8DW100758",
+      "stock": "100758",
+      "title": "2013 NISSAN ROGUE",
+      "url": "https://www.ameriautogroup.com/inventory/nissan/rogue/100758/",
+      "image": "https://www.ameriautogroup.com/dealercenter/img/vehicle-image-notavailable-320x240.jpg",
+      "price": null,
+      "mileage": 130796,
+      "drivetrain": "AWD",
+      "transmission": "AUTOMATIC",
+      "fuel": "GASOLINE"
     }
   ]
 }
