@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T19:25:02.824Z",
+  "updated_at": "2026-11-29T11:18:16.581Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -225,7 +225,7 @@
       "url": "https://www.ameriautogroup.com/inventory/toyota/fj-cruiser/067164/",
       "image": "https://imagescf.dealercenter.net/1280/960/202610-58aa76858dc54dc2ae53dd69fa052cc3.jpg",
       "price": 15495,
-      "mileage": 131084,
+      "mileage": 131385,
       "drivetrain": "4WD",
       "transmission": "AUTOMATIC",
       "fuel": "GASOLINE"
