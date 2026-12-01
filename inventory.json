@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:44:07.148Z",
+  "updated_at": "2026-12-01T05:21:43.527Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -217,18 +217,6 @@
       "drivetrain": "AWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
-    },
-    {
-      "vin": "JTEBU11F670067164",
-      "stock": "067164",
-      "title": "2007 TOYOTA FJ CRUISER",
-      "url": "https://www.ameriautogroup.com/inventory/toyota/fj-cruiser/067164/",
-      "image": "https://imagescf.dealercenter.net/1280/960/202610-58aa76858dc54dc2ae53dd69fa052cc3.jpg",
-      "price": 15495,
-      "mileage": 131385,
-      "drivetrain": "4WD",
-      "transmission": "AUTOMATIC",
-      "fuel": "GASOLINE"
     },
     {
       "vin": "WBA5R7C51KAJ82216",
