@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T05:21:43.527Z",
+  "updated_at": "2026-12-03T01:23:57.709Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -56,7 +56,7 @@
       "title": "2007 FORD ESCAPE",
       "url": "https://www.ameriautogroup.com/inventory/ford/escape/a62574/",
       "image": "https://imagescf.dealercenter.net/1280/960/202611-4e3175325f9c4c6bac4c6d059d8f9a6f.jpg",
-      "price": 7595,
+      "price": 6995,
       "mileage": 80558,
       "drivetrain": "4WD",
       "transmission": "AUTOMATIC",
@@ -250,6 +250,18 @@
       "image": "https://imagescf.dealercenter.net/1280/960/202611-74b6f654b198431f8dc4664104811a5a.jpg",
       "price": 46995,
       "mileage": 13341,
+      "drivetrain": "FWD",
+      "transmission": "AUTOMATIC",
+      "fuel": "HYBRID"
+    },
+    {
+      "vin": "JTDKN3DU2D1654488",
+      "stock": "654488",
+      "title": "2013 TOYOTA PRIUS",
+      "url": "https://www.ameriautogroup.com/inventory/toyota/prius/654488/",
+      "image": "https://imagescf.dealercenter.net/1280/960/202612-8dcae991e9304df2897195f0fa1bf4b5.jpg",
+      "price": null,
+      "mileage": 127813,
       "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
