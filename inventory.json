@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:11:23.806Z",
+  "updated_at": "2026-12-04T22:17:16.382Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -111,6 +111,18 @@
       "fuel": "GASOLINE"
     },
     {
+      "vin": "JTDKN3DU2D1654488",
+      "stock": "654488",
+      "title": "2013 TOYOTA PRIUS",
+      "url": "https://www.ameriautogroup.com/inventory/toyota/prius/654488/",
+      "image": "https://imagescf.dealercenter.net/1280/960/202612-8dcae991e9304df2897195f0fa1bf4b5.jpg",
+      "price": 9995,
+      "mileage": 127813,
+      "drivetrain": "FWD",
+      "transmission": "AUTOMATIC",
+      "fuel": "HYBRID"
+    },
+    {
       "vin": "3HGGK5H41JM735910",
       "stock": "735910",
       "title": "2018 HONDA FIT",
@@ -177,7 +189,7 @@
       "url": "https://www.ameriautogroup.com/inventory/ford/f150-super-cab/c31158/",
       "image": "https://imagescf.dealercenter.net/1280/960/202610-c032c66d1daa48f99e2a299c69586105.jpg",
       "price": 13795,
-      "mileage": 106613,
+      "mileage": 106691,
       "drivetrain": "4WD",
       "transmission": "AUTOMATIC",
       "fuel": "GASOLINE"
@@ -253,30 +265,6 @@
       "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
-    },
-    {
-      "vin": "JTDKN3DU2D1654488",
-      "stock": "654488",
-      "title": "2013 TOYOTA PRIUS",
-      "url": "https://www.ameriautogroup.com/inventory/toyota/prius/654488/",
-      "image": "https://imagescf.dealercenter.net/1280/960/202612-8dcae991e9304df2897195f0fa1bf4b5.jpg",
-      "price": null,
-      "mileage": 127813,
-      "drivetrain": "FWD",
-      "transmission": "AUTOMATIC",
-      "fuel": "HYBRID"
-    },
-    {
-      "vin": "JN8AS5MV8DW100758",
-      "stock": "100758",
-      "title": "2013 NISSAN ROGUE",
-      "url": "https://www.ameriautogroup.com/inventory/nissan/rogue/100758/",
-      "image": "https://www.ameriautogroup.com/dealercenter/img/vehicle-image-notavailable-320x240.jpg",
-      "price": null,
-      "mileage": 130796,
-      "drivetrain": "AWD",
-      "transmission": "AUTOMATIC",
-      "fuel": "GASOLINE"
     }
   ]
 }
