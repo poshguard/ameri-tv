@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:07:43.942Z",
+  "updated_at": "2026-12-09T19:47:19.781Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -253,6 +253,18 @@
       "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
+    },
+    {
+      "vin": "2B4JB25Y62K116584",
+      "stock": "116584",
+      "title": "2002 DODGE RAM WAGON 2500",
+      "url": "https://www.ameriautogroup.com/inventory/dodge/ram-wagon-2500/116584/",
+      "image": "https://imagescf.dealercenter.net/1280/960/202612-8835ca130163491198da3a72d617a89b.jpg",
+      "price": null,
+      "mileage": 85045,
+      "drivetrain": "RWD",
+      "transmission": "AUTOMATIC",
+      "fuel": "GASOLINE"
     }
   ]
 }
