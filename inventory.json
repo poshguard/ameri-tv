@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:47:19.781Z",
+  "updated_at": "2026-12-11T22:44:09.101Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -10,18 +10,6 @@
       "image": "https://imagescf.dealercenter.net/1280/960/202611-5a06316df51d4e8584925db209eba53e.jpg",
       "price": 5495,
       "mileage": 156856,
-      "drivetrain": "FWD",
-      "transmission": "AUTOMATIC",
-      "fuel": "HYBRID"
-    },
-    {
-      "vin": "JTDKB20U653118528",
-      "stock": "118528",
-      "title": "2005 TOYOTA PRIUS",
-      "url": "https://www.ameriautogroup.com/inventory/toyota/prius/118528/",
-      "image": "https://imagescf.dealercenter.net/1280/960/202611-f55c9fd52076494c89afc61ad569619d.jpg",
-      "price": 5495,
-      "mileage": 144848,
       "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
@@ -47,6 +35,18 @@
       "price": 6995,
       "mileage": 80558,
       "drivetrain": "4WD",
+      "transmission": "AUTOMATIC",
+      "fuel": "HYBRID"
+    },
+    {
+      "vin": "JHMFA36248S019960",
+      "stock": "019960",
+      "title": "2008 HONDA CIVIC",
+      "url": "https://www.ameriautogroup.com/inventory/honda/civic/019960/",
+      "image": "https://imagescf.dealercenter.net/1280/960/202612-e5bd4466d5964feb877d3af190b9cdcb.jpg",
+      "price": 6995,
+      "mileage": 129652,
+      "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
     },
@@ -183,30 +183,6 @@
       "fuel": "GASOLINE"
     },
     {
-      "vin": "5TEUU42N77Z462104",
-      "stock": "462104",
-      "title": "2007 TOYOTA TACOMA ACCESS CAB",
-      "url": "https://www.ameriautogroup.com/inventory/toyota/tacoma-access-cab/462104/",
-      "image": "https://imagescf.dealercenter.net/1280/960/202609-d1c21e4c7f4e4dadb3bd4628836a9ee1.jpg",
-      "price": 13995,
-      "mileage": 135107,
-      "drivetrain": "4WD",
-      "transmission": "AUTOMATIC",
-      "fuel": "GASOLINE"
-    },
-    {
-      "vin": "5TDDK3DC6FS105603",
-      "stock": "105603",
-      "title": "2015 TOYOTA SIENNA",
-      "url": "https://www.ameriautogroup.com/inventory/toyota/sienna/105603/",
-      "image": "https://imagescf.dealercenter.net/1280/960/202610-e5f0c6f72d074b268a4664b56709b3f1.jpg",
-      "price": 13995,
-      "mileage": 160808,
-      "drivetrain": "AWD",
-      "transmission": "AUTOMATIC",
-      "fuel": "GASOLINE"
-    },
-    {
       "vin": "JTMRJREV0JD247154",
       "stock": "247154",
       "title": "2018 TOYOTA RAV4 HYBRID",
@@ -217,6 +193,18 @@
       "drivetrain": "AWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
+    },
+    {
+      "vin": "5TEUU42N77Z462104",
+      "stock": "462104",
+      "title": "2007 TOYOTA TACOMA ACCESS CAB",
+      "url": "https://www.ameriautogroup.com/inventory/toyota/tacoma-access-cab/462104/",
+      "image": "https://imagescf.dealercenter.net/1280/960/202609-d1c21e4c7f4e4dadb3bd4628836a9ee1.jpg",
+      "price": 14995,
+      "mileage": 135107,
+      "drivetrain": "4WD",
+      "transmission": "AUTOMATIC",
+      "fuel": "GASOLINE"
     },
     {
       "vin": "WBA5R7C51KAJ82216",
@@ -253,18 +241,6 @@
       "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
-    },
-    {
-      "vin": "2B4JB25Y62K116584",
-      "stock": "116584",
-      "title": "2002 DODGE RAM WAGON 2500",
-      "url": "https://www.ameriautogroup.com/inventory/dodge/ram-wagon-2500/116584/",
-      "image": "https://imagescf.dealercenter.net/1280/960/202612-8835ca130163491198da3a72d617a89b.jpg",
-      "price": null,
-      "mileage": 85045,
-      "drivetrain": "RWD",
-      "transmission": "AUTOMATIC",
-      "fuel": "GASOLINE"
     }
   ]
 }
