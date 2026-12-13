@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:44:09.101Z",
+  "updated_at": "2026-12-13T05:48:42.853Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -241,6 +241,18 @@
       "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
+    },
+    {
+      "vin": "W1Y40CHYXMT058131",
+      "stock": "058131",
+      "title": "2021 MERCEDES-BENZ SPRINTER 2500 CARGO",
+      "url": "https://www.ameriautogroup.com/inventory/mercedes-benz/sprinter-2500-cargo/058131/",
+      "image": "https://www.ameriautogroup.com/dealercenter/img/vehicle-image-notavailable-320x240.jpg",
+      "price": null,
+      "mileage": 100323,
+      "drivetrain": "RWD",
+      "transmission": "AUTOMATIC",
+      "fuel": "GASOLINE"
     }
   ]
 }
