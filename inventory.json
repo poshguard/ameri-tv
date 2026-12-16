@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:32:38.328Z",
+  "updated_at": "2026-12-16T23:41:17.402Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -87,6 +87,18 @@
       "fuel": "HYBRID"
     },
     {
+      "vin": "JTDKN3DU2D1654488",
+      "stock": "654488",
+      "title": "2013 TOYOTA PRIUS",
+      "url": "https://www.ameriautogroup.com/inventory/toyota/prius/654488/",
+      "image": "https://imagescf.dealercenter.net/1280/960/202612-8dcae991e9304df2897195f0fa1bf4b5.jpg",
+      "price": 9795,
+      "mileage": 127813,
+      "drivetrain": "FWD",
+      "transmission": "AUTOMATIC",
+      "fuel": "HYBRID"
+    },
+    {
       "vin": "4T1BF3EK8AU580607",
       "stock": "580607",
       "title": "2010 TOYOTA CAMRY",
@@ -97,18 +109,6 @@
       "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "GASOLINE"
-    },
-    {
-      "vin": "JTDKN3DU2D1654488",
-      "stock": "654488",
-      "title": "2013 TOYOTA PRIUS",
-      "url": "https://www.ameriautogroup.com/inventory/toyota/prius/654488/",
-      "image": "https://imagescf.dealercenter.net/1280/960/202612-8dcae991e9304df2897195f0fa1bf4b5.jpg",
-      "price": 9995,
-      "mileage": 127813,
-      "drivetrain": "FWD",
-      "transmission": "AUTOMATIC",
-      "fuel": "HYBRID"
     },
     {
       "vin": "3HGGK5H41JM735910",
