@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:10:14.201Z",
+  "updated_at": "2026-12-17T19:30:46.332Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -200,7 +200,7 @@
       "title": "2007 TOYOTA TACOMA ACCESS CAB",
       "url": "https://www.ameriautogroup.com/inventory/toyota/tacoma-access-cab/462104/",
       "image": "https://imagescf.dealercenter.net/1280/960/202609-d1c21e4c7f4e4dadb3bd4628836a9ee1.jpg",
-      "price": 14995,
+      "price": 14495,
       "mileage": 135107,
       "drivetrain": "4WD",
       "transmission": "AUTOMATIC",
@@ -215,6 +215,18 @@
       "price": 16595,
       "mileage": 93109,
       "drivetrain": "AWD",
+      "transmission": "AUTOMATIC",
+      "fuel": "GASOLINE"
+    },
+    {
+      "vin": "1FTFX1EFXDFD97888",
+      "stock": "D97888",
+      "title": "2013 FORD F150 SUPER CAB",
+      "url": "https://www.ameriautogroup.com/inventory/ford/f150-super-cab/d97888/",
+      "image": "https://imagescf.dealercenter.net/1280/960/202612-cd3fe0f1ea8f404f927dd566a9c5836f.jpg",
+      "price": 17595,
+      "mileage": 59921,
+      "drivetrain": "4WD",
       "transmission": "AUTOMATIC",
       "fuel": "GASOLINE"
     },
