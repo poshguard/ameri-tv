@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:12:05.982Z",
+  "updated_at": "2026-12-26T21:16:40.977Z",
   "source": "https://www.ameriautogroup.com/inventory/",
   "vehicles": [
     {
@@ -177,7 +177,7 @@
       "url": "https://www.ameriautogroup.com/inventory/toyota/tacoma-access-cab/462104/",
       "image": "https://imagescf.dealercenter.net/1280/960/202609-d1c21e4c7f4e4dadb3bd4628836a9ee1.jpg",
       "price": 13995,
-      "mileage": 135107,
+      "mileage": 135219,
       "drivetrain": "4WD",
       "transmission": "AUTOMATIC",
       "fuel": "GASOLINE"
@@ -226,6 +226,18 @@
       "image": "https://imagescf.dealercenter.net/1280/960/202611-74b6f654b198431f8dc4664104811a5a.jpg",
       "price": 46995,
       "mileage": 13341,
+      "drivetrain": "FWD",
+      "transmission": "AUTOMATIC",
+      "fuel": "HYBRID"
+    },
+    {
+      "vin": "4T1BB3EK7AU117076",
+      "stock": "117076",
+      "title": "2010 TOYOTA CAMRY",
+      "url": "https://www.ameriautogroup.com/inventory/toyota/camry/117076/",
+      "image": "https://imagescf.dealercenter.net/1280/960/202612-0466f3df62db48cf868448a0e3721bc4.jpg",
+      "price": null,
+      "mileage": 81934,
       "drivetrain": "FWD",
       "transmission": "AUTOMATIC",
       "fuel": "HYBRID"
